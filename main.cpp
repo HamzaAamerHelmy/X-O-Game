@@ -8,6 +8,14 @@ enum enGameMode
      PlayerVsComputer = 2 
 };
 
+int randomNumber(int from, int to)
+{
+    to += 1;
+    int randNum = rand() % (to - from) + from;
+    return randNum;
+}
+
+
 void resetScreen()
 {
     system("cls");
@@ -118,10 +126,42 @@ enGameMode chooseGameMode()
      return (enGameMode)userInput;
 }
 
+int fillComputerInput()
+{
+     return randomNumber(0, 9);
+}
+
+enGameMode checkGameMode(enGameMode gameMode)
+{
+     if (gameMode == enGameMode::PlayerVsComputer)
+     {
+          return (enGameMode)fillComputerInput();
+     }
+     return enGameMode::PlayerVsPlayer;
+}
+
 void startGame()
 {
+     int playerInputPosition = 0;
      enGameMode gameMode = chooseGameMode();
 
+     do
+     {
+          drawBoard();
+          
+          cout << "Player 1 (X): ";
+          cin >> playerInputPosition;
+
+     
+          if (checkGameMode(gameMode) == enGameMode::PlayerVsPlayer)
+          {
+               int player2InputPosition = 0;
+               cout << "Player 2 (O): ";
+               cin >> player2InputPosition;
+          }
+
+     } while (playerInputPosition > 9 || playerInputPosition < 1);
+     
 }
 
 void playGame()
