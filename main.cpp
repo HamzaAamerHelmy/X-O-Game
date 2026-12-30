@@ -2,6 +2,12 @@
 #include <conio.h>
 using namespace std;
 
+enum enGameMode 
+{ 
+     PlayerVsPlayer = 1, 
+     PlayerVsComputer = 2 
+};
+
 void resetScreen()
 {
     system("cls");
@@ -88,6 +94,35 @@ void pageHowToPlay()
     char input = _getch();
 }
 
+enGameMode chooseGameMode()
+{
+     int userInput = 0;
+     do
+     {
+          cout << "Game Modes:" << endl;
+          cout << "     [1] Player vs Player" << endl;
+          cout << "     [2] Player vs Computer" << endl;
+     
+          cout << "Choose: ";
+          cin >> userInput;
+
+          if (userInput > 1 || userInput < 2)
+          {
+               cout << "Wrong Input!" << endl;
+               cout << "Please enter a valid number..." << endl;
+               resetScreen();
+          }
+          
+     } while (userInput < 1 || userInput > 2);
+     return (enGameMode)userInput;
+}
+
+void startGame()
+{
+     enGameMode gameMode = chooseGameMode();
+
+}
+
 void playGame()
 {
      short choose = 0;
@@ -100,7 +135,7 @@ void playGame()
 
           if (choose == 1)
           {
-               /* code */
+               startGame();
           }
           else if (choose == 2)
           {
