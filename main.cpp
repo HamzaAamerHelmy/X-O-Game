@@ -2,6 +2,8 @@
 #include <conio.h>
 using namespace std;
 
+char array[3][3];
+
 enum enGameMode 
 { 
      PlayerVsPlayer = 1, 
@@ -114,7 +116,7 @@ enGameMode chooseGameMode()
           cout << "Choose: ";
           cin >> userInput;
 
-          if (userInput > 1 || userInput < 2)
+          if (userInput < 1 || userInput > 2)
           {
                cout << "Wrong Input!" << endl;
                cout << "Please enter a valid number..." << endl;
@@ -127,7 +129,7 @@ enGameMode chooseGameMode()
 
 int fillComputerInput()
 {
-     return randomNumber(0, 9);
+     return randomNumber(1, 9);
 }
 
 enGameMode checkGameMode(enGameMode gameMode)
