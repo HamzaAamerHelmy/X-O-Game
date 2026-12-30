@@ -91,8 +91,9 @@ void pageHowToPlay()
 void playGame()
 {
      short choose = 0;
-         
-     while (choose < 3)
+     
+     
+     while (choose != 3)
      {
           printMainMenuScreen();
           choose = readMainMenuChoose();
@@ -105,6 +106,11 @@ void playGame()
           {
                pageHowToPlay();
           }
+          else
+          {
+               exit(0);
+          }
+          
 
           printMainMenuScreen();
           choose = readMainMenuChoose();
