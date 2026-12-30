@@ -96,6 +96,7 @@ void pageHowToPlay()
 
 enGameMode chooseGameMode()
 {
+     resetScreen();
      int userInput = 0;
      do
      {
@@ -140,15 +141,12 @@ void playGame()
           else if (choose == 2)
           {
                pageHowToPlay();
+               continue;
           }
           else
           {
                exit(0);
           }
-          
-
-          printMainMenuScreen();
-          choose = readMainMenuChoose();
      }
 }
 
