@@ -6,7 +6,6 @@ void resetScreen()
     system("cls");
 }
 
-
 void drawBoard()
 {
     for (int i = 1; i <= 3; i++)
