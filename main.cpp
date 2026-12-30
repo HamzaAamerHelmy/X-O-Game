@@ -90,6 +90,10 @@ void pageHowToPlay()
 void playGame()
 {
      short choose = 0;
+     
+     printMainMenuScreen();
+     choose = readMainMenuChoose();
+
      while (choose < 3)
      {
           if (choose == 1)
