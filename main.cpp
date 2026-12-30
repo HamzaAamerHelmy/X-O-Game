@@ -26,6 +26,7 @@ void RunApp()
 
 int main()
 {
+    RunApp();
 
     return 0;
 }
