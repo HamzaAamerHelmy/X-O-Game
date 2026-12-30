@@ -39,6 +39,27 @@ void printMainMenuScreen()
          << endl;
 }
 
+short readMainMenuChoose()
+{
+    short userInput = 0;
+
+    do
+    {
+        cout << "Choose: ";
+        cin >> userInput;
+
+        if (userInput > 3 || userInput < 1)
+        {
+            cout << "Wrong Input!" << endl;
+            cout << "Please Enter A valid Number ..." << endl
+                 << endl;
+        }
+
+    } while (userInput > 3 || userInput < 1);
+
+    return userInput;
+}
+
 void RunApp()
 {
     drawBoard();
