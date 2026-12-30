@@ -19,6 +19,26 @@ void drawBoard()
     cout << "------------------------------------" << endl;
 }
 
+void printMainMenuScreen()
+{
+    resetScreen();
+
+    cout << "========================================" << endl
+         << endl;
+    cout << "                 X-O Game               " << endl
+         << endl;
+    cout << "========================================" << endl
+         << endl
+         << endl;
+    cout << "       1. Start Game" << endl;
+    cout << "       2. How To Play" << endl;
+    cout << "       3. Exit" << endl
+         << endl
+         << endl;
+    cout << "========================================" << endl
+         << endl;
+}
+
 void RunApp()
 {
     drawBoard();
