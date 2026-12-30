@@ -63,6 +63,7 @@ short readMainMenuChoose()
 
 void pageHowToPlay()
 {
+     resetScreen();
     cout << "========================================" << endl
          << endl;
     cout << "               HOW TO PLAY              " << endl
