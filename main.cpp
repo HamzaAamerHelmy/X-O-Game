@@ -1,4 +1,5 @@
 #include <iostream>
+#include <conio.h>
 using namespace std;
 
 void resetScreen()
@@ -58,6 +59,32 @@ short readMainMenuChoose()
     } while (userInput > 3 || userInput < 1);
 
     return userInput;
+}
+
+void printPageHowToPlay()
+{
+    cout << "========================================" << endl
+         << endl;
+    cout << "               HOW TO PLAY              " << endl
+         << endl;
+    cout << "========================================" << endl
+         << endl
+         << endl;
+
+    cout << "1. You can play against another player or against the computer" << endl << endl;
+
+    cout << "2. Player 1 uses (X)." << endl << endl;
+
+    cout << "3. Player 2 or Computer uses (O)." << endl << endl;
+
+    cout << "4. Players take turns choosing an available cell." << endl << endl;
+
+    cout << "5. The first to get 3 marks in a row, column, or diagonal wins!" << endl << endl;
+
+    cout << "6. If all cells are filled and no one wins, the ends in a draw." << endl << endl;
+    
+    cout << "Press any key to return...";
+    char input = _getch();
 }
 
 void RunApp()
