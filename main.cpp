@@ -15,7 +15,6 @@ int randomNumber(int from, int to)
     return randNum;
 }
 
-
 void resetScreen()
 {
     system("cls");
@@ -148,7 +147,7 @@ void startGame()
      do
      {
           drawBoard();
-          
+
           cout << "Player 1 (X): ";
           cin >> playerInputPosition;
 
