@@ -61,7 +61,7 @@ short readMainMenuChoose()
     return userInput;
 }
 
-void printPageHowToPlay()
+void pageHowToPlay()
 {
     cout << "========================================" << endl
          << endl;
@@ -85,6 +85,22 @@ void printPageHowToPlay()
     
     cout << "Press any key to return...";
     char input = _getch();
+}
+
+void playGame()
+{
+     short choose = 0;
+     while (choose < 3)
+     {
+          if (choose == 1)
+          {
+               /* code */
+          }
+          else if (choose == 2)
+          {
+               pageHowToPlay();
+          }
+     }
 }
 
 void RunApp()
