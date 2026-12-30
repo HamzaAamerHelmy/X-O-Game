@@ -1,6 +1,12 @@
 #include <iostream>
 using namespace std;
 
+void resetScreen()
+{
+    system("cls");
+}
+
+
 void drawBoard()
 {
     for (int i = 1; i <= 3; i++)
@@ -14,9 +20,13 @@ void drawBoard()
     cout << "------------------------------------" << endl;
 }
 
-int main()
+void RunApp()
 {
     drawBoard();
+}
+
+int main()
+{
 
     return 0;
 }
