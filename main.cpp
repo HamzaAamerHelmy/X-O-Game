@@ -105,7 +105,7 @@ void playGame()
 
 void RunApp()
 {
-    drawBoard();
+    playGame();
 }
 
 int main()
