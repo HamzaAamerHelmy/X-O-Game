@@ -6,8 +6,8 @@ char array[3][3];
 
 enum enGameMode 
 { 
-     PlayerVsPlayer = 1, 
-     PlayerVsComputer = 2 
+     PlayerVsPlayer = 1,
+     PlayerVsComputer = 2
 };
 
 int randomNumber(int from, int to)
