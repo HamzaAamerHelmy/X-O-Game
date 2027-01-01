@@ -2,7 +2,7 @@
 #include <conio.h>
 using namespace std;
 
-char array[3][3];
+char board[3][3];
 
 enum enGameMode 
 { 
@@ -22,7 +22,7 @@ void resetScreen()
     system("cls");
 }
 
-void drawBoard()
+void drawBoard(char board[3][3])
 {
     for (int i = 1; i <= 3; i++)
     {
