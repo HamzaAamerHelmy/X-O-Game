@@ -148,7 +148,7 @@ void startGame()
 
      do
      {
-          drawBoard();
+          drawBoard(board);
 
           cout << "Player 1 (X): ";
           cin >> playerInputPosition;
